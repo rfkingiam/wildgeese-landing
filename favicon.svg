@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Minimal V-formation of three geese, brass on transparent -->
+  <g fill="#a8763d">
+    <!-- Lead goose, top center -->
+    <path d="M32 16 L34 22 L32 21 L30 22 Z" />
+    <!-- Right wing goose -->
+    <path d="M44 32 L46 38 L44 37 L42 38 Z" />
+    <!-- Left wing goose -->
+    <path d="M20 32 L22 38 L20 37 L18 38 Z" />
+  </g>
+</svg>
